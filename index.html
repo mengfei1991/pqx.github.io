@@ -2,365 +2,100 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>润妍（福建）健康科技有限公司 - 专注食用菌赛道十年</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>润妍（福建）健康科技有限公司</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Microsoft YaHei", sans-serif;
-        }
-        body {
-            background-color: #f5f5f5;
-            color: #333;
-            line-height: 1.6;
-        }
-        /* 顶部导航/品牌栏 */
-        .header {
-            background-color: #ff7f24;
-            color: #fff;
-            padding: 15px 20px;
-            text-align: center;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        .header h1 {
-            font-size: 20px;
-            font-weight: 600;
-        }
-        .header p {
-            font-size: 12px;
-            margin-top: 3px;
-            opacity: 0.9;
-        }
-        /* 通用容器/板块样式 */
-        .container {
-            width: 95%;
-            margin: 15px auto;
-            background: #fff;
-            border-radius: 10px;
-            padding: 20px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
-        .section-title {
-            font-size: 18px;
-            color: #ff7f24;
-            font-weight: 600;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #ff7f24;
-            margin-bottom: 15px;
-            display: inline-block;
-        }
-        /* 图片展示区（适配实拍图） */
-        .img-box {
-            width: 100%;
-            border-radius: 8px;
-            margin: 10px 0;
-            overflow: hidden;
-            background-color: #f8f8f8;
-        }
-        .img-box img {
-            width: 100%;
-            height: auto;
-            display: block;
-            object-fit: cover;
-        }
-        .img-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-            margin: 15px 0;
-        }
-        .img-grid .img-box {
-            margin: 0;
-        }
-        /* 文字内容样式 */
-        .text-content {
-            font-size: 14px;
-            margin: 8px 0;
-        }
-        .text-content strong {
-            color: #ff7f24;
-            font-weight: 600;
-        }
-        /* 列表样式 */
-        .list-item {
-            margin: 10px 0;
-            padding-left: 15px;
-            position: relative;
-        }
-        .list-item::before {
-            content: "●";
-            color: #ff7f24;
-            position: absolute;
-            left: 0;
-            top: 2px;
-        }
-        /* 产品矩阵样式 */
-        .product-card {
-            background-color: #fafafa;
-            border-radius: 8px;
-            padding: 15px;
-            margin: 12px 0;
-            border-left: 4px solid #ff7f24;
-        }
-        .product-card h4 {
-            font-size: 16px;
-            margin-bottom: 8px;
-            color: #333;
-        }
-        /* 合作模式样式 */
-        .coop-mode {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 15px;
-        }
-        .coop-item {
-            flex: 1 1 45%;
-            background-color: #fafafa;
-            padding: 12px;
-            border-radius: 8px;
-            text-align: center;
-            border: 1px solid #eee;
-        }
-        .coop-item h5 {
-            color: #ff7f24;
-            margin-bottom: 5px;
-            font-size: 15px;
-        }
-        .coop-item p {
-            font-size: 12px;
-            color: #666;
-        }
-        /* 底部联系方式 */
-        .footer {
-            background-color: #333;
-            color: #fff;
-            padding: 20px;
-            text-align: center;
-            margin-top: 20px;
-            border-radius: 10px 10px 0 0;
-        }
-        .footer p {
-            font-size: 14px;
-            margin: 5px 0;
-        }
-        .footer .qrcode {
-            width: 100px;
-            height: 100px;
-            background-color: #fff;
-            margin: 10px auto;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #333;
-        }
-        /* 回到顶部 */
-        .back-top {
-            position: fixed;
-            bottom: 30px;
-            right: 20px;
-            width: 40px;
-            height: 40px;
-            background-color: #ff7f24;
-            color: #fff;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-            text-decoration: none;
-            font-size: 20px;
-        }
-        /* 响应式适配 */
-        @media (max-width: 768px) {
-            .img-grid {
-                grid-template-columns: 1fr;
-            }
-            .coop-item {
-                flex: 1 1 100%;
-            }
-        }
+        body{margin:0;font-family:"Microsoft YaHei",sans-serif;background:#f5f5f5;}
+        .header{background:#ff7f24;color:#fff;padding:15px;text-align:center;}
+        .container{width:95%;margin:15px auto;background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.08);}
+        .title{font-size:18px;color:#ff7f24;border-bottom:2px solid #ff7f24;padding-bottom:5px;margin-bottom:15px;display:inline-block;}
+        .img-wrap{width:100%;height:auto;background:#f8f8f8;border-radius:8px;overflow:hidden;margin:10px 0;}
+        .img-wrap img{width:100%;height:auto;display:block;}
+        .list{padding-left:20px;line-height:1.8;font-size:14px;}
+        .list li{margin:8px 0;list-style:none;position:relative;}
+        .list li::before{content:"●";color:#ff7f24;position:absolute;left:-15px;}
+        .footer{background:#333;color:#fff;padding:20px;text-align:center;margin-top:20px;}
+        p{font-size:14px;line-height:1.7;}
     </style>
 </head>
 <body>
-    <!-- 顶部品牌栏 -->
-    <div class="header">
-        <h1>润妍（福建）健康科技有限公司</h1>
-        <p>十年专注食用菌赛道 · 共享轻养红利</p>
+
+<div class="header">
+    <h2>润妍（福建）健康科技有限公司</h2>
+    <p>十年专注食用菌赛道 · 共享轻养红利</p>
+</div>
+
+<!-- 企业简介 -->
+<div class="container">
+    <div class="title">企业简介</div>
+    <div class="img-wrap">
+        <img src="https://s41.ax1x.com/2026/04/06/peNwmlR.png" alt="企业大楼">
     </div>
+    <p>润妍前身是古田最早生产鲜炖银耳产品的天宸农业开发公司，也是古田最早试验银耳多糖功能饮料生产的企业。</p>
+    <p>新厂房占地7000多平方米，拥有5条标准化生产线，员工200多人，达产后年产值超1亿元。</p>
+    <p>主营鲜炖银耳饮品、银耳多糖功能饮料、猴头菇功能饮料，拥有绿印、臻润、果相逢、润非四大商标。</p>
 
-    <!-- 企业简介 -->
-    <div class="container">
-        <h3 class="section-title">企业简介</h3>
-        <!-- 1. 企业外景实拍图 -->
-        <div class="img-box">
-            <img src="https://s41.ax1x.com/2026/04/06/peNwmlR.png~tplv-a9r32ns2d0-image.image" alt="润妍企业外景">
-        </div>
-        <div class="text-content">
-            润妍前身是古田最早生产鲜炖银耳产品的<strong>天宸农业开发公司</strong>，也是古田最早试验银耳多糖功能饮料生产的企业。新厂产房占地<strong>7000多平方米</strong>，拥有5条标准化生产线，员工200多人，达产后年产值超1亿元。
-        </div>
-        <div class="text-content">
-            主营鲜炖银耳饮品、银耳多糖功能饮料、猴头菇功能饮料，拥有<strong>绿印、臻润、果相逢、润非</strong>四大商标，获食品安全管理体系、危害分析和关键控制点等权威认证，鲜炖银耳市场占有率达<strong>30%以上</strong>，与「我是不白吃」等一线品牌深度合作。
-        </div>
-        <div class="text-content" style="margin-top:15px;">
-            <strong>核心优势：</strong>
-        </div>
-        <div class="list-item">源头掌控：位于“食用菌之都”古田，与福建农林大学生命科学院共建产学研平台</div>
-        <div class="list-item">智能制造：集古田食用菌研发中心科研力量，科技驱动产业升级</div>
-        <div class="list-item">渠道深耕：多元化渠道网络，覆盖主流电商平台，研产销一体化</div>
+    <div class="title">核心优势</div>
+    <ul class="list">
+        <li>源头掌控：位于“食用菌之都”古田，与福建农林大学生命科学院共建产学研平台</li>
+        <li>智能制造：集古田食用菌研发中心科研力量，科技驱动产业升级</li>
+        <li>渠道深耕：多元化渠道网络，覆盖主流电商平台，产研销一体化</li>
+    </ul>
+</div>
+
+<!-- 核心优势 -->
+<div class="container">
+    <div class="title">企业核心优势</div>
+    <div class="img-wrap">
+        <img src="https://s41.ax1x.com/2026/04/06/peNwuOx.png" alt="生产车间">
     </div>
+    <ul class="list">
+        <li>智能化生产线：121℃高温高压瞬杀，保持脆嫩口感</li>
+        <li>自动化灌装+云端存档，全程可追溯</li>
+        <li>产地直采+冷链锁鲜，原料新鲜安全</li>
+    </ul>
+</div>
 
-    <!-- 企业核心优势 -->
-    <div class="container">
-        <h3 class="section-title">企业核心优势</h3>
-        <!-- 2. 生产车间实拍图 -->
-        <div class="img-box">
-            <img src="https://s41.ax1x.com/2026/04/06/peNwuOx.png~tplv-a9r32ns2d0-image.image" alt="润妍智能化生产线">
-        </div>
-        <h4 style="font-size:16px; margin:10px 0;">✨ 智能化生产线 · 锁住鲜活营养</h4>
-        <div class="list-item">工厂即实验室，121℃高温高压瞬杀，杀灭芽孢同时保持脆嫩口感</div>
-        <div class="list-item">自动化技术+机械灌装，降低人工接触，云端存档实现批次追溯</div>
-        
-        <h4 style="font-size:16px; margin:15px 0 10px 0;">🌱 新鲜原材料 · 锁住原生营养</h4>
-        <div class="list-item">产地即保鲜仓，当季采收拒绝久存，冷链秒级锁鲜延缓营养流失</div>
-        <div class="list-item">原料附专属生长档案，从田间到车间全程溯源，安全透明</div>
-        
-        <h4 style="font-size:16px; margin:15px 0 10px 0;">🛡️ 全链检测 · 六道安全锁护航</h4>
-        <div class="text-content">原料筛查→水质监测→杀菌验证→成品全检→权威抽检→运输监控，配合ISO22000体系，不合格品绝不放行！</div>
-        
-        <h4 style="font-size:16px; margin:15px 0 10px 0;">📚 多维优势 · 合作更有保障</h4>
-        <div class="list-item">研发优势：与福建农林大学共建专家工作站，提升核心研发能力</div>
-        <div class="list-item">成本优势：原产地直采，货源稳定且具备价格优势</div>
-        <div class="list-item">合作优势：数十家知名品牌长期合作经验，成熟服务体系</div>
+<!-- 产品矩阵 -->
+<div class="container">
+    <div class="title">产品矩阵</div>
+    <div class="img-wrap">
+        <img src="https://s41.ax1x.com/2026/04/06/peNwn61.png" alt="产品矩阵">
     </div>
+    <ul class="list">
+        <li>清水系列：开罐即食，便捷烹饪</li>
+        <li>即食银耳系列：10秒即享，轻养健康</li>
+        <li>多糖功能饮系列：核心营养，开瓶直达</li>
+    </ul>
+</div>
 
-    <!-- 产品矩阵与应用场景 -->
-    <div class="container">
-        <h3 class="section-title">产品矩阵与应用场景</h3>
-        <!-- 3. 产品全家福实拍图 -->
-        <div class="img-box">
-            <img src="https://s41.ax1x.com/2026/04/06/peNwn61.png~tplv-a9r32ns2d0-image.image" alt="润妍产品全家福">
-        </div>
-
-        <!-- 清水系列 -->
-        <div class="product-card">
-            <h4>清水系列 · 便捷烹饪新标准</h4>
-            <div class="list-item">开罐即食，无需浸泡/去沙/剪根，节省70%备料时间</div>
-            <div class="list-item">商业无菌+低盐配方，常温储运，降低冷链成本</div>
-            <div class="list-item">代表产品：清水滑子菇，适配炒菜、烧汤、凉菜、火锅等多场景</div>
-        </div>
-
-        <!-- 即食银耳羹系列 -->
-        <div class="product-card">
-            <h4>即食银耳羹系列 · 轻养新零食</h4>
-            <div class="list-item">10秒即享，替代90分钟慢炖，多糖溶出率提升30%</div>
-            <div class="list-item">低糖零防腐剂，洁净标签更健康</div>
-            <div class="list-item">代表产品：雪耳燕窝、果相逢银耳清露</div>
-        </div>
-
-        <!-- 精炖/多糖饮/吸吸袋系列 -->
-        <div class="product-card">
-            <h4>精炖/多糖饮/吸吸袋系列 · 随身轻养</h4>
-            <div class="list-item">精炖系列：海参/人参银耳，绵密胶质，鲜润滋养</div>
-            <div class="list-item">多糖饮系列：核心多糖+30%，开瓶直饮，低糖无防腐</div>
-            <div class="list-item">吸吸袋系列：金银花西柚/枇杷雪梨银耳露，解腻润喉，便携即饮</div>
-        </div>
-
-        <!-- 应用场景 -->
-        <h4 style="font-size:16px; margin:15px 0 10px 0;">🎯 多元应用场景 · 赋能渠道增值</h4>
-        <div class="list-item">家庭厨房：一材四吃，解决备菜痛点，提升烹饪效率</div>
-        <div class="list-item">即食消费：办公室轻养、餐饮店原料，复购率高</div>
-        <div class="list-item">食品安全：标准化食材+全链路溯源，锚定安全资质</div>
-        <div class="list-item">特殊膳食：低脂高纤，适配健康管理人群需求</div>
+<!-- 品质承诺 -->
+<div class="container">
+    <div class="title">品质承诺</div>
+    <div class="img-wrap">
+        <img src="https://s41.ax1x.com/2026/04/06/peNwVfJ.png" alt="品质认证">
     </div>
+    <ul class="list">
+        <li>安全承诺：品质零容忍，退货率低于0.1%</li>
+        <li>营养承诺：科学锁鲜，膳食纤维高于行业均值</li>
+        <li>权威认证：ISO22000食品安全体系认证</li>
+    </ul>
+</div>
 
-    <!-- 品质承诺 -->
-    <div class="container">
-        <h3 class="section-title">品质承诺</h3>
-        <!-- 4. 检测报告实拍图 -->
-        <div class="img-box">
-            <img src="https://s41.ax1x.com/2026/04/06/peNwVfJ.png~tplv-a9r32ns2d0-image.image" alt="润妍品质认证">
-        </div>
-        <div class="text-content" style="text-align:center; font-size:16px; margin-bottom:20px;">
-            <strong>安全 · 营养 · 环保 三位一体</strong>
-        </div>
-        <div class="product-card" style="text-align:center;">
-            <h4>安全承诺</h4>
-            <p>坚持品质“零容忍”，市场退货率<strong>低于0.1%</strong></p>
-        </div>
-        <div class="product-card" style="text-align:center;">
-            <h4>营养承诺</h4>
-            <p>科学工艺锁营养，膳食纤维含量<strong>高于均值20%</strong></p>
-        </div>
-        <div class="product-card" style="text-align:center;">
-            <h4>环保承诺</h4>
-            <p>推行清洁生产，单位能耗年降5%，包装减重15%</p>
-        </div>
+<!-- 合作伙伴 -->
+<div class="container">
+    <div class="title">合作伙伴</div>
+    <div class="img-wrap">
+        <img src="https://s41.ax1x.com/2026/04/06/peNwEY4.png" alt="合作伙伴">
     </div>
+    <p style="text-align:center; margin-top:10px;">构建共生共赢生态，与一线品牌深度合作</p>
+</div>
 
-    <!-- 合作模式 -->
-    <div class="container">
-        <h3 class="section-title">合作模式</h3>
-        <!-- 5. 合作伙伴实拍图 -->
-        <div class="img-box">
-            <img src="https://s41.ax1x.com/2026/04/06/peNwEY4.png~tplv-a9r32ns2d0-image.image" alt="润妍合作伙伴">
-        </div>
-        <div class="text-content" style="margin-bottom:15px;">
-            构建共生共赢生态，<strong>24小时专属客服响应</strong>，解锁增量市场，多种合作模式按需选择！
-        </div>
-        <div class="coop-mode">
-            <div class="coop-item">
-                <h5>经销/商超/电商</h5>
-                <p>区域保护·阶梯返利·物料支持·一件代发</p>
-            </div>
-            <div class="coop-item">
-                <h5>餐饮/食品工厂</h5>
-                <p>OEM贴牌·联合研发·副产物合作·30天快速交付</p>
-            </div>
-            <div class="coop-item" style="flex:1 1 100%;">
-                <h5>社区团购/品牌共建</h5>
-                <p>共推健康菌菇文化·共享数据洞察·联合打造爆款</p>
-            </div>
-        </div>
-    </div>
+<div class="footer">
+    <p>📞 招商热线：13850302238</p>
+    <p>📍 地址：福建省宁德市古田县吉巷乡 润妍福建健康科技有限公司</p>
+    <p>© 2026 润妍（福建）健康科技有限公司 版权所有</p>
+</div>
 
-    <!-- 底部联系方式 -->
-    <div class="footer">
-        <div class="qrcode">
-            <!-- 替换为：企业招商/公众号二维码 -->
-            招商二维码
-        </div>
-        <p>📞 联系电话：0593-3819688</p>
-        <p>📠 传真：0593-3819788</p>
-        <p>📍 生产地址：古田县城西街道六一四路四支南路涵头岭2号</p>
-        <p style="margin-top:20px; font-size:12px; opacity:0.8;">爱生活，爱自己 · 润妍与您共享美好明天</p>
-    </div>
-
-    <!-- 回到顶部 -->
-    <a href="#" class="back-top">↑</a>
-
-    <script>
-        // 回到顶部平滑滚动
-        document.querySelector('.back-top').addEventListener('click', function(e) {
-            e.preventDefault();
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-        // 图片懒加载
-        document.addEventListener('DOMContentLoaded', function() {
-            const imgs = document.querySelectorAll('img');
-            imgs.forEach(img => {
-                img.loading = 'lazy';
-            });
-        });
-    </script>
 </body>
 </html>
